@@ -2,10 +2,10 @@
 
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import ReactLenis from "lenis/react";
-import ContactCTA from '@/components/sections/contact/ContactCTA';
+import ContactCenter from '@/components/sections/contact/ContactCenter';
 import FaqSplitMedia from '@/components/sections/faq/FaqSplitMedia';
 import FeatureCardOne from '@/components/sections/feature/FeatureCardOne';
-import FooterBaseReveal from '@/components/sections/footer/FooterBaseReveal';
+import FooterMedia from '@/components/sections/footer/FooterMedia';
 import HeroSplitDoubleCarousel from '@/components/sections/hero/HeroSplitDoubleCarousel';
 import MetricCardOne from '@/components/sections/metrics/MetricCardOne';
 import MetricSplitMediaAbout from '@/components/sections/about/MetricSplitMediaAbout';
@@ -167,24 +167,24 @@ export default function LandingPage() {
   </div>
 
   <div id="contact" data-section="contact">
-      <ContactCTA
-      useInvertedBackground={false}
+      <ContactCenter
+      tag="Contact Us"
+      title="Get in Touch"
+      description="Visit us in Kolkata or fill the form below to start your project."
       background={{ variant: "radial-gradient" }}
-      tag="Let's connect"
-      title="Ready to landscape your dream space?"
-      description="Contact us today to schedule your consultation for an elegant outdoor design."
-      buttons={[{ text: "Get a Consultation", href: "mailto:info@mavira.com" }]}
     />
   </div>
 
   <div id="footer" data-section="footer">
-      <FooterBaseReveal
+      <FooterMedia
       logoText="Mavira Landscapes"
+      imageSrc="http://img.b2bpic.net/free-photo/building-night_1127-3369.jpg"
       columns={[
         { title: "Quick Links", items: [{ label: "About", href: "#about" }, { label: "Portfolio", href: "#portfolio" }] },
-        { title: "Services", items: [{ label: "Zen Design", href: "#" }, { label: "Office Patio", href: "#" }] },
+        { title: "Office", items: [{ label: "123 Park Street, Kolkata", href: "#" }] },
         { title: "Legal", items: [{ label: "Privacy Policy", href: "#" }, { label: "Terms of Use", href: "#" }] }
       ]}
+      copyrightText="© 2025 Mavira Landscapes. All rights reserved."
     />
   </div>
       </ReactLenis>
