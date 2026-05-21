@@ -105,7 +105,7 @@ export default function LandingPage() {
       products={[
         { id: "1", brand: "Installation", name: "Office Patio Wall", price: "Custom", rating: 5, reviewCount: "48", imageSrc: "http://img.b2bpic.net/free-photo/modern-cafe-interior-design-with-wooden-wall-green-wall-grey-chairs_191095-99746.jpg" },
         { id: "2", brand: "Design", name: "Zen Meditation Space", price: "Custom", rating: 5, reviewCount: "32", imageSrc: "http://img.b2bpic.net/free-photo/woman-sitting-lotus-position-morning-fresh-air_1153-3992.jpg" },
-        { id: "3", brand: "Build", name: "Water Feature Lighting", price: "Custom", rating: 5, reviewCount: "24", imageSrc: "http://img.b2bpic.net/free-photo/building-night_1127-3369.jpg" },
+        { id: "3", brand: "Build", name: "Water Feature Lighting", price: "Custom", rating: 5, reviewCount: "24", imageSrc: "http://img.b2bpic.net/free-photo/building-night_1127-3369.jpg?_wi=1" },
         { id: "4", brand: "Design", name: "Calm Garden Area", price: "Custom", rating: 5, reviewCount: "56", imageSrc: "http://img.b2bpic.net/free-photo/pond_23-2148013427.jpg" },
         { id: "5", brand: "Build", name: "Elegant Patio", price: "Custom", rating: 5, reviewCount: "41", imageSrc: "http://img.b2bpic.net/free-photo/beautiful-modern-plants-deco_23-2149198591.jpg" },
         { id: "6", brand: "Design", name: "Feature Focal Point", price: "Custom", rating: 5, reviewCount: "29", imageSrc: "http://img.b2bpic.net/free-photo/multiplication-sign-made-with-natural-green-grass-yellow-flowers-isolated_169016-59664.jpg" }
@@ -179,7 +179,7 @@ export default function LandingPage() {
   <div id="footer" data-section="footer">
       <FooterMedia
       logoText="Mavira Landscapes"
-      imageSrc="http://img.b2bpic.net/free-photo/building-night_1127-3369.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/building-night_1127-3369.jpg?_wi=2"
       columns={[
         { title: "Quick Links", items: [{ label: "About", href: "#about" }, { label: "Portfolio", href: "#portfolio" }] },
         { title: "Office", items: [{ label: "123 Park Street, Kolkata", href: "#" }] },
