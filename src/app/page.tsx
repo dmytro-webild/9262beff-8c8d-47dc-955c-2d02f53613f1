@@ -172,6 +172,7 @@ export default function LandingPage() {
       title="Get in Touch"
       description="Visit us in Kolkata or fill the form below to start your project."
       background={{ variant: "radial-gradient" }}
+      useInvertedBackground={false}
     />
   </div>
 
