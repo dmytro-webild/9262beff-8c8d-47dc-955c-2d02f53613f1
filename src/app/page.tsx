@@ -136,6 +136,7 @@ export default function LandingPage() {
       animationType="slide-up"
       textboxLayout="split"
       showRating={true}
+      useInvertedBackground={false}
       testimonials={[
         { id: "1", name: "Arijit Sen", handle: "@sen_office", testimonial: "Fantastic experience. The office patio feature wall is a stunning focal point.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/crazy-man-funny-expression_1194-3203.jpg" },
         { id: "2", name: "Priya Sharma", handle: "@priya_design", testimonial: "The zen garden created such a calm atmosphere for my workspace.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/confident-hispanic-expert-explaining-his-idea_1262-16155.jpg" },
